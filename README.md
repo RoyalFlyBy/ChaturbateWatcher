@@ -1,5 +1,6 @@
 # ChaturbateDownloader
 
+NOTE: This program has been deprecated for a while but [a new release from the standalone downloader](https://github.com/RoyalFlyBy/ChaturbateDownloader/releases/tag/v1.1.0) has revived the "watcher" functionality of automatically recording models as the go online.
 A CLI Chaturbate.com downloader that allows you to download streams as they are live in the highest quality available without the weird layers on top of the screen, upon email notification without further interaction while you are doing other things.
 
 ##### Supports the following
